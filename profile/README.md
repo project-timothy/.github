@@ -4,34 +4,38 @@
 
 <br>
 
-An open back office for missionaries and small ministries. Timothy keeps
+A back office for missionaries and small ministries. Timothy keeps
 the books, watches the calendar, and brings one brief, so the person
 doing the work can get back to it.
 
-### What's here
+See it at **[asktimothy.org](https://asktimothy.org)**.
 
-- **[giving-network](https://github.com/project-timothy/giving-network)**,
-  the giving and support module: how a ministry or an individual
-  missionary takes gifts without giving up their own books or paying a
-  cut of every dollar to a platform.
-- **[website](https://github.com/project-timothy/website)**, the public
-  landing page: **[asktimothy.org](https://asktimothy.org)**
+### Ask for the code
+
+Timothy's code is free under the GNU Affero General Public License
+(AGPL-3.0), and we share it with people who ask. It keeps ministries'
+books, so we like to know who has a copy.
+
+Write to **hello@soninthefaith.org** and tell us who you are, the
+ministry you serve, and what you have in mind.
 
 ### How it's built
 
-- **Open source.** AGPL-3.0 on the core, with an additional permission
-  under section 7 so a contribution comes in under
-  Apache-2.0 without a signed CLA.
 - **Never holds funds.** Every deployment routes money through the
-  receiving organization's own merchant account. The platform is never
-  a money transmitter, and every ministry's books stay under that
-  ministry's own control.
+  receiving organization's own merchant account, and every ministry's
+  books stay under that ministry's own control.
+- **Runs where you want it.** Your copy runs on your own Linux server,
+  and the install guide comes with it.
 - **Pluggable.** Built as modules on a back-office engine, so an
   organization runs only the pieces it needs.
 
 ### Contributing
 
-Trunk-based, one issue per branch, one PR per issue, squash-merge. See
-[`docs/working-agreement.md`](https://github.com/project-timothy/giving-network/blob/main/docs/working-agreement.md)
-in giving-network for the how. Everyone's welcome, believer or not; the
-code doesn't ask.
+Adapters, translations, and tests are all welcome. Ask for the code
+first, and we'll help you pick a place to start. Everyone's welcome,
+believer or not; the code doesn't ask.
+
+### Found a security problem?
+
+Email **hello@soninthefaith.org** with Security in the subject line.
+A maintainer acknowledges every report within a week.
